@@ -266,6 +266,8 @@ AllowedIPs = 0.0.0.0/0
 PersistentKeepalive = 25
 ```
 
+The `AllowedIPs = 0.0.0.0/0` setting routes IPv4 traffic through the tunnel. To route only selected IPv4 networks, replace it with the CIDR ranges you want to send through WireGuard. If you need to exclude a local network from a full IPv4 tunnel, the [AllowedIPs calculator](https://wg.vpnsmith.com/allowedips) can calculate the remaining ranges. Review the result and test access to both the local network and the VPN. IPv6 routing needs separate consideration; this IPv4 example does not route IPv6 traffic through the tunnel.
+
 ---
 
 ## Linux
